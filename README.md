@@ -14,6 +14,8 @@
 
 [![Live Demo](https://img.shields.io/badge/%E2%96%B2%20LIVE%20DEMO-COMMUTO--IOTA.VERCEL.APP-00DF8F?style=for-the-badge&logo=vercel&logoColor=black)](https://commuto-iota.vercel.app/)
 [![CI](https://img.shields.io/github/actions/workflow/status/ananyajain327/Commuto/ci.yml?branch=main&style=for-the-badge&label=CI&logo=githubactions&logoColor=white)](https://github.com/ananyajain327/Commuto/actions)
+[![Release](https://img.shields.io/github/v/release/ananyajain327/Commuto?style=for-the-badge&label=RELEASE&color=00DF8F)](https://github.com/ananyajain327/Commuto/releases)
+[![Changelog](https://img.shields.io/badge/CHANGELOG-KEEP_A_CHANGELOG-8B5CF6?style=for-the-badge)](CHANGELOG.md)
 
 ---
 
@@ -189,9 +191,35 @@ docker compose up --build -d
 
 ---
 
+## 🗺️ Roadmap
+
+- [x] Core ride-sharing flow (post, search, book)
+- [x] Real-time tracking, chat & SOS safety center
+- [x] Wallet + Razorpay payments
+- [x] Driver KYC verification workflow
+- [ ] Native mobile app (React Native)
+- [ ] Public REST API docs (OpenAPI / Swagger UI)
+- [ ] Route optimization & split-fare recommendations
+
+See [open issues](https://github.com/ananyajain327/Commuto/issues) for the full list of planned work.
+
+---
+
 ## 🤝 Contributing
 
 Contributions are welcome! Please check [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on branch naming, code style, and submitting pull requests.
+
+Looking for a place to start? Browse issues labeled
+[`good first issue`](https://github.com/ananyajain327/Commuto/labels/good%20first%20issue)
+and [`help wanted`](https://github.com/ananyajain327/Commuto/labels/help%20wanted).
+
+---
+
+## ⭐ Star History
+
+If Commuto helped you, a star goes a long way!
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ananyajain327/Commuto&type=Date)](https://star-history.com/#ananyajain327/Commuto&Date)
 
 ---
 
